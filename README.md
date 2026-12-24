@@ -87,4 +87,8 @@ The planned modules exist as empty files that mark where the code will go.
 
 See the [contributing guide](https://github.com/fluxions-labs/.github/blob/main/CONTRIBUTING.md).
 
+## License
+
+[MIT](LICENSE)
+
 gkcc is a [Fluxions Labs](https://github.com/fluxions-labs) project.
